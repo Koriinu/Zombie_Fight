@@ -11,7 +11,8 @@ public class Health : MonoBehaviour
     public UnityEvent onDamaged;
     public UnityEvent onDied;
 
-    public float Current { get; private set; }
+    [SerializeField] float current;
+    public float Current { get => current; private set => current = value; }
     public float Max => maxHealth;
     public bool IsDead { get; private set; }
 
