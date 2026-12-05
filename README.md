@@ -36,6 +36,7 @@ WASD move, mouse look, Space jump, left click shoot, R reload, Esc pause
 - [ ] Aimdown sights
 
 ## Notes
+- Game is in a playable state and will be noted as the Alpha.
 - Made for School Project
 - Don't know how much will be made and or if I'll continue to work on it
 
