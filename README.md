@@ -35,5 +35,9 @@ WASD move, mouse look, Space jump, left click shoot, R reload, Esc pause
 - [ ] Crosshair
 - [ ] Aimdown sights
 
+## Notes
+- Made for School Project
+- Don't know how much will be made and or if I'll continue to work on it
+
 ## Credits
 Made by Luke Merian. Starter packages (FirstPersonPlayer, AudioManager, PauseManager and others) provided by the course by Dan Cox.
