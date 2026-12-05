@@ -51,6 +51,9 @@ public class Gun : MonoBehaviour
 
     void Update()
     {
+        // Read the left mouse button directly (no Input Action needed for firing).
+        triggerHeld = Mouse.current != null && Mouse.current.leftButton.isPressed;
+
         fireTimer.Tick(Time.deltaTime);
 
         if (IsReloading)
@@ -87,6 +90,7 @@ public class Gun : MonoBehaviour
         }
 
         AmmoInMag--;
+        Debug.Log($"Shot fired. Ammo left in mag: {AmmoInMag}"); // temporary debug line
 
         if (muzzleFlash != null) muzzleFlash.Play();
         if (soundPlayer != null && shotSound != null) soundPlayer.PlaySoundEffect(shotSound);
@@ -126,11 +130,7 @@ public class Gun : MonoBehaviour
     }
 
     // --- Input System messages (PlayerInput set to "Send Messages") ---
-
-    void OnFire(InputValue value)
-    {
-        triggerHeld = value.isPressed;
-    }
+    // Firing is read from the mouse in Update(); only Reload uses an Input Action.
 
     void OnReload(InputValue value)
     {
