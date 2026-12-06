@@ -28,12 +28,12 @@ WASD move, mouse look, Space jump, left click shoot, R reload, Esc pause
 - [x] Crosshair
 
 ## Still to do
--[] Weapon buying
--[] Expanding arena
--[] Replace capsules with models
--[] Gun models
--[] Aim down sights
--[] Change "Bullet objects" to "Bullet tracer effects" (Gun currently uses hitscan)
+-[ ] Weapon buying
+-[ ] Expanding arena
+-[ ] Replace capsules with models
+-[ ] Gun models
+-[ ] Aim down sights
+-[ ] Change "Bullet objects" to "Bullet tracer effects" (Gun currently uses hitscan)
 
 ## Notes
 - Game is in a playable state and will be noted as the Alpha.
