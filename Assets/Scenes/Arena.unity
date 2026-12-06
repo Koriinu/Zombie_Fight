@@ -875,12 +875,12 @@ MonoBehaviour:
   shootOrigin: {fileID: 599820622}
   soundPlayer: {fileID: 728136723}
   muzzleFlash: {fileID: 0}
-  damage: 25
+  damage: 34
   range: 100
   shotsPerSecond: 6
   automatic: 1
-  magazineSize: 12
-  reserveAmmo: 60
+  magazineSize: 20
+  reserveAmmo: 100
   reloadTime: 1.5
   hitMask:
     serializedVersion: 2
@@ -3439,7 +3439,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaveSpawner
   zombiePrefab: {fileID: 8077770012980084787, guid: a0aa03d94a67cf94a85f9bfebfcb0923, type: 3}
-  runnerPrefab: {fileID: 0}
+  runnerPrefab: {fileID: 8077770012980084787, guid: 3dd5475757a27dc49b74c0f1d811019d, type: 3}
   spawnPointsRoot: {fileID: 430602803}
   player: {fileID: 599820622}
   firstWaveDelay: 3
@@ -3456,7 +3456,19 @@ MonoBehaviour:
       m_Calls: []
   onWaveCleared:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 599820623}
+        m_TargetAssemblyTypeName: Gun, Assembly-CSharp
+        m_MethodName: AddAmmo
+        m_Mode: 3
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 60
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!4 &1843688247
 Transform:
   m_ObjectHideFlags: 0

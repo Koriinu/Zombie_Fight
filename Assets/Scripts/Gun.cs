@@ -90,7 +90,6 @@ public class Gun : MonoBehaviour
         }
 
         AmmoInMag--;
-        Debug.Log($"Shot fired. Ammo left in mag: {AmmoInMag}"); // temporary debug line
 
         if (muzzleFlash != null) muzzleFlash.Play();
         if (soundPlayer != null && shotSound != null) soundPlayer.PlaySoundEffect(shotSound);
