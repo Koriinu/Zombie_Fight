@@ -11,6 +11,7 @@ public class WaveSpawner : MonoBehaviour
 
     [Header("References")]
     [SerializeField] GameObject zombiePrefab;
+    [SerializeField] GameObject runnerPrefab;     // optional second zombie type
     [SerializeField] Transform spawnPointsRoot;   // empty object whose CHILDREN are spawn points
     [SerializeField] Transform player;            // optional: falls back to the "Player" tag
 
@@ -22,6 +23,10 @@ public class WaveSpawner : MonoBehaviour
     [SerializeField] float spawnInterval = 1f;
     [SerializeField] int maxAliveAtOnce = 12;
     [SerializeField] float minSpawnDistanceFromPlayer = 12f;
+
+    [Header("Second zombie type")]
+    [SerializeField] int runnersStartAtWave = 3;
+    [SerializeField, Range(0f, 1f)] float runnerChance = 0.3f;
 
     [Header("Events (for the HUD later)")]
     public UnityEvent<int> onWaveStarted;
@@ -130,7 +135,14 @@ public class WaveSpawner : MonoBehaviour
             return false;
         }
 
-        GameObject go = Instantiate(zombiePrefab, hit.position, Quaternion.identity);
+        // Sometimes spawn the runner instead of the normal zombie.
+        GameObject prefab = zombiePrefab;
+        if (runnerPrefab != null && CurrentWave >= runnersStartAtWave && Random.value < runnerChance)
+        {
+            prefab = runnerPrefab;
+        }
+
+        GameObject go = Instantiate(prefab, hit.position, Quaternion.identity);
 
         NavMeshAgent agent = go.GetComponent<NavMeshAgent>();
         if (agent != null) agent.Warp(hit.position);

@@ -3435,10 +3435,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1843688245}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5b557f63162379d4d8d0da4c2f9eda8e, type: 3}
+  m_Script: {fileID: 11500000, guid: 385f279d705877e41b2b21a54c2d0027, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaveSpawner
   zombiePrefab: {fileID: 8077770012980084787, guid: a0aa03d94a67cf94a85f9bfebfcb0923, type: 3}
+  runnerPrefab: {fileID: 0}
   spawnPointsRoot: {fileID: 430602803}
   player: {fileID: 599820622}
   firstWaveDelay: 3
@@ -3448,24 +3449,14 @@ MonoBehaviour:
   spawnInterval: 1
   maxAliveAtOnce: 12
   minSpawnDistanceFromPlayer: 12
+  runnersStartAtWave: 3
+  runnerChance: 0.3
   onWaveStarted:
     m_PersistentCalls:
       m_Calls: []
   onWaveCleared:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 599820623}
-        m_TargetAssemblyTypeName: Gun, Assembly-CSharp
-        m_MethodName: AddAmmo
-        m_Mode: 3
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 30
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
 --- !u!4 &1843688247
 Transform:
   m_ObjectHideFlags: 0
