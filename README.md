@@ -23,17 +23,17 @@ WASD move, mouse look, Space jump, left click shoot, R reload, Esc pause
 - [x] Main menu
 - [x] Gunshot, player and zombie audio
 - [x] Hit feedback (damage flash, muzzle flash)
+- [x] Second zombie type (Runner)
+- [x] Ammo Refill after each wave
+- [x] Crosshair
 
 ## Still to do
-- [ ] Second zombie type
-- [ ] Replace capsule placeholders with models
-- [ ] Weapon buying between waves
-- [ ] Expanding Area
-- [ ] Way to get more Ammo
-- [ ] Gun Models
-- [ ] Bullet objects
-- [ ] Crosshair
-- [ ] Aimdown sights
+- [ ] Weapon buying
+- [ ] Expanding arena
+- [ ] Replace capsules with models
+- [ ] Gun models
+- [ ] Aim down sights
+- [ ] Change "Bullet objects" to "Bullet tracer effects" (Gun currently uses hitscan)
 
 ## Notes
 - Game is in a playable state and will be noted as the Alpha.
