@@ -40,5 +40,13 @@ WASD move, mouse look, Space jump, left click shoot, R reload, Esc pause
 - Made for School Project
 - Don't know how much will be made and or if I'll continue to work on it
 
+## Project Reflection
+
+- What went well?
+ Being solo in my group meant I was able to control everything about the game without worrying about others.  I didn't have to wait on others for work and was able to work on all aspects of the game.  
+
+- What could be improved
+  Time management, Pushing to Orgin, and Group Check in.  I didn't do alot of this project till later but I did make the project and do a couple things early on however I'm unsure when that is.  Not pushing to orgin, making a read me and failing to do the group check hurt me.
+
 ## Credits
 Made by Luke Merian. Starter packages (FirstPersonPlayer, AudioManager, PauseManager and others) provided by the course by Dan Cox.
